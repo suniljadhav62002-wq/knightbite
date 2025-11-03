@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+    #cover{
+    background:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0)),url("https://nrzl4apc.knight-bite.com/main/res/index/app-link-background.svg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    margin: 0;
+}
+#nav-bar{
+    background-color: rgba(0, 0, 0, 0.3);
+    padding:17px;
+    display: flex;
+    flex-direction: row;
+    list-style-type: none;
+}
+#first-nav-link{
+    margin-left :800px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-right: 45px;
+    color: white;
+    text-decoration: none;
+}
+.nav-links{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-right: 45px;
+    color: white;
+    text-decoration: none;
+}
+
+#cover-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#cover-container h1{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: 900;
+    text-align: center;
+    margin-top: 200px;
+    color: white;
+    font-size: 65px;
+}
+
+#cover-btn-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn-img{
+    margin-top: 0;
+    width:220px;
+    height:150px;
+    margin-right: 20px;
+    transition-duration: 0.5s;
+}
+
+.btn-img:hover{
+    transform: scale(0.98);
+}
+.ft-heading{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: 900;
+    text-align: center;
+    margin-top: 110px;
+    font-size: 40px;
+}
+#features{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding: 30px;
+    justify-content: space-between;
+}
+
+.ft-card{
+    margin-right: 10px;
+    margin-left: 30px;
+    height: 500px;
+    width: 220px;
+}
+
+.ft-card-desc{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+}
+
+#banner-1{
+    background-image: url("	https://nrzl4apc.knight-bite.com/main/res/index/banner-1.webp");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#banner-1 h1{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: 900;
+    text-align: center;
+    color: white;
+    font-size: 65px;    
+}
+
+#banner-2{
+    background-image: url("https://nrzl4apc.knight-bite.com/main/res/index/banner-2.webp");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#banner-2 h1{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: 900;
+    text-align: center;
+    color: white;
+    font-size: 65px;  
+    width: 700px;  
+}
+
+#menu-btn{
+    background-color: transparent;
+    border: 1px solid white;
+    color: white;
+    border-radius: 20px;
+    height: 50px;
+    width: 150px;
+}
+
+#cws{
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+}
+
+.sub-cws{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+#cs-ul{
+    list-style-type: none;
+}
+#cs-ul li{
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+.img{
+margin-right: 10px;
+}
+
+.cws-heading{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#ql-ul li{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 10px;
+}
+
+#email-desc{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 10px;
+    width: 250px;
+}
+
+input{
+    background-color: transparent;
+    border: 1px solid black;
+    border-radius: 20px;
+    color: black;
+    height: 40px;
+    width: 300px;
+}
+
+input::placeholder{
+    color: black;
+}
+
+#play-btn{
+    position: absolute;
+    height: 50px;
+    width: 50px;
+    top: 3267px;
+    left: 86vw;
+    transition-duration: 0.3s;
+}
+
+#play-btn:hover{
+    transform: scale(1.1);
+}
+
+#sm-apps{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.sm-img{
+    margin-right: 10px;
+    transition-duration: 0.3s;
+}
+
+.sm-img:hover{
+    transform: scale(1.1);
+}
+
+#logos{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+#cpr{
+    text-align: center;
+    background: linear-gradient(to right,rgb(145, 42, 145),rgb(211, 44, 72));
+    color: white;
+    padding: 15px;
+}
+    </style>
+</head>
+<body>
+    <div id="cover">    
+        <nav>
+            <ul id="nav-bar">
+                <img src="https://nrzl4apc.knight-bite.com/main/res/brand-logo.svg" alt="">
+                <a href="#" id = "first-nav-link"><li>Home</li></a>
+                <a href="#" class = "nav-links"><li>About</li></a>
+                <a href="#" class = "nav-links"><li>Menu</li></a>
+                <a href="#" class = "nav-links"><li>Franchise</li></a>
+            </ul>
+        </nav>
+
+        <div id="cover-container">
+            <h1>ORDER LATE NIGHT MEALS</h1>
+            <div id="cover-btn-container">
+                <img src="https://nrzl4apc.knight-bite.com/main/res/index/ios-store.svg" alt="" class="btn-img">
+                <img src="https://nrzl4apc.knight-bite.com/main/res/index/google-play-badge.svg" alt="" class="btn-img">
+            </div>
+        </div>
+    </div>
+    <h1 class="ft-heading">Features</h1>
+    <div id="features">
+        <div class="ft-card">
+            <img src="https://knight-bite.com/res/index/feature-1.svg" class="ft-card-img" alt="">
+            <p class="ft-card-desc">Late Night Delivery<br>Till 4 am</p>
+        </div>
+        <div class="ft-card">
+            <img src="https://knight-bite.com/res/index/feature-2.svg" class="ft-card-img" alt="">
+            <p class="ft-card-desc">Order on App Or Call 080-4710607</p>
+        </div>
+        <div class="ft-card">
+            <img src="	https://knight-bite.com/res/index/feature-3.svg" class="ft-card-img" alt="">
+            <p class="ft-card-desc">Delivery within 40 mins</p>
+        </div>
+        <div class="ft-card">
+            <img src="https://knight-bite.com/res/index/feature-4.svg" class="ft-card-img" alt="">
+            <p class="ft-card-desc">Food for every kind of hunger</p>
+        </div>
+        <div class="ft-card">
+            <img src="	https://knight-bite.com/res/index/feature-5.svg" class="ft-card-img" alt="">
+            <p class="ft-card-desc">Place Bulk orders through App</p>
+        </div>
+    </div>
+    <div id="banner-1">
+        <h1>ENJOY FOOD, ENJOY LIFE</h1>
+    </div>
+    <div id="banner-2">
+        <h1>Burger, fries, shakes and many more</h1>
+        <button id="menu-btn">See Full Menu</button>
+    </div>
+    <h1 class="ft-heading">Connect With Us</h1>
+    <div id="cws">
+        <div class="sub-cws">
+            <div>
+                <h1 class="cws-heading">Contact Us</h1>
+                <ul id="cs-ul">
+                    <li><img src="https://nrzl4apc.knight-bite.com/main/res/index/mail_icon.svg" class="img" alt=""><p>knightbiteixe@gmail.com</p></li>
+                    <li><img src="https://nrzl4apc.knight-bite.com/main/res/index/phone_icon.svg" class="img" alt=""><p>‪+91 8047106107‬</p></li>
+                </ul>
+            </div>
+            <div>
+                <h1 class="cws-heading">Quick Links</h1>
+                <ul id="ql-ul">
+                    <li>Delivery Policies</li>
+                    <li>Privacy Policies</li>
+                    <li>Careers (Coming soon)</li>
+                    <li>Franchise</li>
+                </ul>
+            </div>
+            <div>
+                <p id="email-desc">Enter your email address below to be the first to know everything about us, where we’ll be next, and how you can come along!
+                 Join us on our adventure.</p>
+                 <input type="text" id="email-input" placeholder="Enter your email">
+                 <img src="https://nrzl4apc.knight-bite.com/main/res/index/email-btn.svg" alt="" id="play-btn">
+            </div>
+        </div>
+        <div class="sub-cws">
+            <div>
+                <h1 class="cws-heading">Head Office</h1>
+                <p class="email-desc">Mangaluru-575001</p>
+            </div>
+            <div>
+                <h1 class="cws-heading">Locations</h1>
+                <p class="email-desc">Bengaluru, Mangalore, Manipal, Udupi</p>
+            </div>
+            <div>
+                <h1 class="cws-heading">Follow Us</h1>
+                <div id="sm-apps">
+                    <img src="https://knight-bite.com/res/instagram.svg" class="sm-img" alt="">
+                    <img src="https://knight-bite.com/res/facebook.svg" class="sm-img" alt="">
+                    <img src="https://knight-bite.com/res/twitter.svg" class="sm-img" alt="">
+                    <img src="https://knight-bite.com/res/linkedin.svg" class="sm-img" alt="">
+                    <img src="https://knight-bite.com/res/youtube.svg" class="sm-img" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="logos">
+        <img src="https://knight-bite.com/res/index/brand_logo-1_footer.svg" alt="">
+    </div>
+
+    <p id="cpr">&copy; Copyright 2025. Knight Bite. All Rights Reserved</p>
+
+    
+</body>
+</html>
